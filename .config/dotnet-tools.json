@@ -10,7 +10,7 @@
       "rollForward": false
     },
     "dotnet-serve": {
-      "version": "1.10.175",
+      "version": "1.10.193",
       "commands": [
         "dotnet-serve"
       ],
